@@ -1,0 +1,71 @@
+name: microfit_app
+description: The 5-Minute Fitness Revolution - AI-crafted micro-workouts
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  provider: ^6.0.5
+  http: ^1.1.0
+  shared_preferences: ^2.2.0
+  intl: ^0.18.1
+  flutter_staggered_animations: ^1.1.1
+  animated_bottom_navigation_bar: ^1.3.0
+  flutter_svg: ^2.0.7
+  camera: ^0.10.5+5
+  tflite_flutter: ^0.10.4
+  path_provider: ^2.0.15
+  vibration: ^1.8.1
+  web_socket_channel: ^2.4.0
+  socket_io_client: ^2.0.2
+  google_sign_in: ^6.1.5
+  firebase_core: ^2.15.1
+  firebase_auth: ^4.7.3
+  firebase_analytics: ^10.4.4
+  uuid: ^3.0.7
+  logger: ^2.0.2+1
+  google_fonts: ^5.1.0
+  lottie: ^2.0.0
+  cached_network_image: ^3.2.3
+  workmanager: ^0.5.2
+  percent_indicator: ^4.2.3
+  flutter_countdown_timer: ^4.1.0
+  easy_localization: ^3.0.3
+  get_it: ^7.6.4
+  equatable: ^2.0.5
+  rxdart: ^0.27.7
+  image_picker: ^1.0.4
+  path: ^1.8.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/lottie/
+    - assets/icons/
+    - assets/models/
+    - assets/translations/
+  
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
